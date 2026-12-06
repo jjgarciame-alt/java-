@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería de Fotos Accesible</title>
+  <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body onload="setTabFocus()">
+  <header>
+    <h1>Mi Galería de Fotos Accesible</h1>
+  </header>
+
+  <main>
+    <div id="image">
+      Pasa el ratón o enfoca una imagen con el teclado para verla aquí.
+    </div>
+
+    <section class="gallery">
+      <h2>Colección de 6 imágenes</h2>
+      <img class="preview" src="img/foto1.jpg" alt="Montañas nevadas al amanecer con cielo despejado"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" src="img/foto2.jpg" alt="Cafetería pequeña con luces cálidas y mesas de madera"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" src="img/foto3.jpg" alt="Sendero rodeado de árboles verdes en un bosque húmedo"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" src="img/foto4.jpg" alt="Olas suaves llegando a una playa de arena dorada"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" src="img/foto5.jpg" alt="Biblioteca luminosa con estanterías altas llenas de libros"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" src="img/foto6.jpg" alt="Puente iluminado reflejándose en un río durante la noche"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+    </section>
+  </main>
+
+  <script src="js/gallery.js"></script>
+</body>
+</html>
